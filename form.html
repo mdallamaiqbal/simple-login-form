@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form</title>
+    <style>
+       .form-container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 90vh;
+       }
+       form{
+        display: flex;
+        flex-direction: column;
+        width: 25%;
+        height: 400px;
+        text-align: center;
+        background: linear-gradient(90deg, #017685 , #027083);
+       }
+       form input{
+        width: 300px;
+        padding: 10px;
+        border-radius: 5px;
+        border: none;
+        outline: none;
+        margin: 15px auto;
+       }
+       form h1{
+        font-size: 30px;
+        padding-top: 30px;
+        font-weight: 600;
+       }
+       form input[type="submit"]{
+        width: 200px;
+        font-size: 18px;
+        font-weight: 500;
+        background: linear-gradient(60deg, #06b7d6 , #013f85);
+       }
+    </style>
+</head>
+<body>
+    <section class="form-container">
+        <form>
+        <h1>Please Login</h1>
+        <input type="email" name="" id="" placeholder="Enter Your Email" required>
+        <input type="password" name="" id="" placeholder="Enter Your Password" required>
+        <input type="submit" value="Submit">
+        </form>
+    </section>
+</body>
+</html>
